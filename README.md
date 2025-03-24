@@ -30,7 +30,7 @@ Desenvolver uma **nova** WebAPI em .NET que realize um CRUD no Oracle de sua esc
    Baseado na sua turma, faça o clone do repositório:
 
    ```sh
-   git clone https://github.com/2TDSPJ-25/CP1.git
+   git clone https://github.com/2TDSPK-25/CP1.git
    ```
 
 2. **📂 Navegue até o diretório do projeto**
