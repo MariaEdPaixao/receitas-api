@@ -1,4 +1,7 @@
 
+using Microsoft.EntityFrameworkCore;
+using receitas_da_duda.Infrastructure.Contexts;
+
 namespace receitas_da_duda
 {
     public class Program
@@ -13,6 +16,12 @@ namespace receitas_da_duda
             // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
+
+            //adicionando injeção de dependência do contexto do banco de dados
+            builder.Services.AddDbContext<RecipeCookContext>(options =>
+            {
+                options.UseOracle(builder.Configuration.GetConnectionString("Oracle"));
+            });
 
             var app = builder.Build();
 

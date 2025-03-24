@@ -4,13 +4,13 @@ using receitas_da_duda.Infrastructure.Persistense;
 
 namespace receitas_da_duda.Infrastructure.Contexts
 {
-    public class RecipeContext(DbContextOptions<RecipeContext> options) : DbContext(options)
+    public class RecipeCookContext(DbContextOptions<RecipeCookContext> options) : DbContext(options)
     {
-        public DbSet<Recipe> Recipes { get; set; }
+        public DbSet<RecipeCook> RecipesCook { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            modelBuilder.ApplyConfiguration(new RecipeMapping());
+            modelBuilder.ApplyConfiguration(new RecipeCookMapping());
         }
     }
 }
