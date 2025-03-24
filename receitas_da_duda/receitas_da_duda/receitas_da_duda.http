@@ -1,0 +1,6 @@
+@receitas_da_duda_HostAddress = http://localhost:5232
+
+GET {{receitas_da_duda_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
